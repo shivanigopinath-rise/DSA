@@ -1,0 +1,25 @@
+
+class Solution {
+    public Node insertAfter(Node head, int key, int x) {
+
+        Node temp = head;
+
+        while (temp != null) {
+
+            if (temp.data == key) {
+
+                Node newNode = new Node(x);
+
+                newNode.next = temp.next;
+
+                temp.next = newNode;
+
+                break;
+            }
+
+            temp = temp.next;
+        }
+
+        return head;
+    }
+}
